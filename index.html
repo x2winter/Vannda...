@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Player</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0b;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 95%;
+  max-width: 900px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: black;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Video Player</h2>
+
+  <div class="video">
+    <iframe
+      src="https://www.image2url.com/r2/default/videos/1795915314992-dc5e1075-6485-4617-a79c-0870e4ab9916.mp4"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+</body>
+</html>
